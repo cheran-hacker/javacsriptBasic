@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> javascript</title>
+    <link rel="stylesheet" href="">
+    <script src="script.js"></script>
+</head>
+
+<body>
+    <!-- <h1 id="demo"></h1>
+            <script>
+                {
+               let a,b,c; 
+               a=5;
+               b=10;
+               c=a*b;
+               document.getElementById('demo').innerHTML="The value of C is "+c+".";
+            }
+       </script>  -->
+    <!-- <h1 id="dem"></h1>
+   <button type="button" onclick="document.getElementById('dem').innerHTML=Date()">click</button> 
+
+     <h1 id="demo_a"></h1>
+     <button type="button"  onclick='document.getElementById("demo_a").innerHTML="Bannari"'>click</button>
+     <p id="demo_"> BIT</p>
+     <button  type="button" onclick="document.getElementById('demo_').style.fontSize='100px' ">click</button>
+
+     <p id="function"> Hello BIT</p>
+     <button type="button" onclick="myFunction()">click</button>
+     <p id="write">HELLO</p>
+     <button type="button" onclick="document.write(10000*200)">submit</button>
+     <button type="button" onclick="window.print()">Print </button>  
+
+     <p id="two">hi</p>
+<button type="button" onclick="document.getElementById('two').style.display='none'">click</button>
+     <h1 class="one"></h1> -->
+
+    <!-- <button onclick="myfunction()">click here</button>
+     <h2 id="vijay"></h2>
+    <script>
+       let firstName,LastName;
+       firstName="Joseph";
+       LastName="Vijay";
+       document.getElementById('vijay').innerHTML="CM of Tamilnadu  in 2026 is " + firstName+" "+LastName ;
+    </script> 
+     -->
+    <!--- <img src="/images/bulb_off.png" id="bulb_off"  alt="Bulb_off" style="width:200px; height: 250px;">
+ <button type="button" onclick="document.getElementById('bulb_off').src='/images/bulb_on.png'" >Bulb on</button>
+ <button type="button" onclick="document.getElementById('bulb_off').src='/images/bulb_off.png'">Bulb off</button>  -->
+
+    <p id="function"></p>
+    <script>
+        let a, b, c;
+        a = 5;
+        b = 5;
+        c = a + b;
+        document.getElementById('function').innerHTML = "The value of C is" + c + " .";
+    </script>
+    <p id="function2"></p>
+    <script>
+        function myFunction(x, y) {
+            return x * y;
+        }
+        let z = myFunction(34, 24);
+        document.getElementById('function2').innerHTML = z;
+    </script>
+    <p id="function3"></p>
+    <script>
+        function message(name, course) {
+            return "Hello " + name + " .!! Welcome to " + course + " Stack";
+        }
+        document.getElementById('function3').innerHTML = message("Cheran", "MERN")
+    </script>
+
+    <p id="function4"></p>
+    <script>
+        myAfunction = (j, k) => j * k;
+        let result = myAfunction(29, 1);
+        document.getElementById('function4').innerHTML = result;
+    </script>
+
+    <p id="function5"></p>
+    <script>
+        const college = {
+            name: "BIT",
+            students: "7234",
+            address: "Sathy"
+        };
+        document.getElementById('function5').innerHTML = "My College Name is " + college.name + "  our college Have " +
+            college.students + " Students is Located in " + college.address + ".";
+    </script>
+
+    <p id="function6"></p>
+    <script>
+        const person = {};
+        person.name = "Cheran";
+        person.age = 20;
+        person.city = "Ranipet";
+        person.role = "Student";
+        document.getElementById('function6').innerHTML = "Person Name is " + person.name + " his age is " + person.age +
+            " coming from " + person.city + " his Role is " + person.role + " ."
+    </script>
+    <p id="function7"></p>
+    <script>
+        const persons = {
+            firstName: "cheran",
+            lastname: "jaityu",
+            cCity: "Ranipet",
+            fullName: function() {
+                return this.firstName + " " + this.lastname + " from " + this.cCity;
+            }
+        };
+        document.getElementById('function7').innerHTML = persons.fullName();
+    </script>
+    <p id="function8"></p>
+
+    <script>
+        const students = ["Cheran", "Jaisre", "Manoj"];
+        students[2] = " Malavika";
+        document.getElementById('function8').innerHTML = students;
+    </script>
+    <p id="function9"></p>
+    <script>
+        const Student = new Map([
+            ["IT", 196],
+            ["AIDS", 196],
+            ["CSE", 340]
+        ]);
+        let num = Student.get('AIDS');
+        document.getElementById('function9').innerHTML = "Total NO of Students in IT is " + num + ".";
+    </script>
+
+</body>
+
+</html>
